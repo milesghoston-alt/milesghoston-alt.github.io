@@ -22,11 +22,12 @@ jobs:
           python3 seed_leads.py
           python3 build_demos.py --out _out
           python3 round3/make_round3.py --out _out
+          python3 round4/make_round4.py --out _out
           python3 gen_outreach.py
           python3 gen_call_sheet.py
       - name: Publish demos to branch root
         run: |
-          for d in */; do d="${d%/}"; if [ "$d" = ".github" ] || [ "$d" = "_out" ] || [ "$d" = "round3" ]; then continue; fi; if [ ! -d "_out/$d" ]; then rm -rf "$d"; fi; done
+          for d in */; do d="${d%/}"; if [ "$d" = ".github" ] || [ "$d" = "_out" ] || [ "$d" = "round3" ] || [ "$d" = "round4" ]; then continue; fi; if [ ! -d "_out/$d" ]; then rm -rf "$d"; fi; done
           cp -r _out/. .
           rm -rf _out
           git config user.name "github-actions[bot]"
