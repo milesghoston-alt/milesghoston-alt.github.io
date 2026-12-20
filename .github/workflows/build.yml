@@ -25,7 +25,7 @@ jobs:
           python3 gen_call_sheet.py
       - name: Publish demos to branch root
         run: |
-          for d in */; do d="${d%/}"; if [ "$d" != ".github" ] && [ ! -d "_out/$d" ]; then rm -rf "$d"; fi; done
+          for d in */; do d="${d%/}"; if [ "$d" = ".github" ] || [ "$d" = "_out" ]; then continue; fi; if [ ! -d "_out/$d" ]; then rm -rf "$d"; fi; done
           cp -r _out/. .
           rm -rf _out
           git config user.name "github-actions[bot]"
