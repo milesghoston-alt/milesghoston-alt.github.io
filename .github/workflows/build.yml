@@ -1,0 +1,33 @@
+name: Build demo sites
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build leads, demos and outreach file
+        run: |
+          python3 seed_leads.py
+          python3 build_demos.py --out _out
+          python3 gen_outreach.py
+      - name: Publish demos to branch root
+        run: |
+          cp -r _out/. .
+          rm -rf _out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Build demo sites [skip ci]" || echo "no changes"
+          git push
