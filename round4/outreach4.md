@@ -1,67 +1,68 @@
-# The Standout - Round 4 Ready-to-Send Emails (53 Email-Only Leads)
+# The Standout - Round 4 Emails (53 Email-Only Leads)
 
-Status: sent 2026-12-20 from milesghoston@gmail.com by Buffy. Round 4 of 2026-12-20.
+Status: SENT 2026-12-20 (11:13-11:16 PT) from milesghoston@gmail.com by Buffy. Round 4 of 2026-12-20.
 
 - 53 new Sacramento-area small businesses in Elk Grove, Roseville, Citrus Heights, Folsom, Rancho Cordova, Davis, Woodland and Galt. Each has no website and a public email (source URL below every email).
 - Each email includes the $397 Stripe link and the $25/month care plan.
+- Rows 33-53: the secondary offers-page link in the sent email has a typo. The $397 Stripe link is correct in all 53.
 - Each business is contacted at most once a week. Reply STOP means opt out: do not email again.
 - Track replies in tracker.csv. Follow-up is due 2 days later if no reply.
 
 | # | Business | Area | Public email | Demo link | Status |
 |---|----------|------|--------------|-----------|--------|
-| 1 | Rob's Handyman Service | Elk Grove | nildasmanonly@aol.com | https://milesghoston-alt.github.io/robs-handyman-service-elk-grove/ | READY - to send |
-| 2 | Landpark Landscape | Elk Grove | landparklandscape@comcast.net | https://milesghoston-alt.github.io/landpark-landscape-elk-grove/ | READY - to send |
-| 3 | Jose of all trades LLC | Elk Grove | joseofalltrades916@gmail.com | https://milesghoston-alt.github.io/jose-of-all-trades-elk-grove/ | READY - to send |
-| 4 | C & M Cleaning Services 916 | Elk Grove | 777cleaning@gmail.com | https://milesghoston-alt.github.io/c-and-m-cleaning-services-916/ | READY - to send |
-| 5 | Pro Cuts & Spa | Elk Grove | procutsspa@gmail.com | https://milesghoston-alt.github.io/pro-cuts-spa-elk-grove/ | READY - to send |
-| 6 | Friendly Nails | Elk Grove | friendlynails.eg@gmail.com | https://milesghoston-alt.github.io/friendly-nails-elk-grove/ | READY - to send |
-| 7 | The Fade Room Elk Grove | Elk Grove | Thefaderoom916@gmail.com | https://milesghoston-alt.github.io/the-fade-room-elk-grove/ | READY - to send |
-| 8 | The Filipino Table LLC | Elk Grove | thefilipinotable916@gmail.com | https://milesghoston-alt.github.io/the-filipino-table-elk-grove/ | READY - to send |
-| 9 | Fiji Roadside BBQ | Elk Grove | khiladizkrazykitchen916@gmail.com | https://milesghoston-alt.github.io/fiji-roadside-bbq-elk-grove/ | READY - to send |
-| 10 | PAL Painting Inc | Elk Grove | palpaintingco@gmail.com | https://milesghoston-alt.github.io/pal-painting-elk-grove/ | READY - to send |
-| 11 | Kaprico Painting | Elk Grove | kapricopainting@yahoo.com | https://milesghoston-alt.github.io/kaprico-painting-elk-grove/ | READY - to send |
-| 12 | Major League Landscaping | Elk Grove | MajorLeagueLandscape916@gmail.com | https://milesghoston-alt.github.io/major-league-landscaping-elk-grove/ | READY - to send |
-| 13 | Home Run Cleaning Service | Roseville | homeruncleaningrocks@gmail.com | https://milesghoston-alt.github.io/home-run-cleaning-roseville/ | READY - to send |
-| 14 | Marika's Home Services | Roseville | mariporter4@gmail.com | https://milesghoston-alt.github.io/marikas-home-services/ | READY - to send |
-| 15 | Primos Landscaping 916 | Roseville | primoslandscaping916@gmail.com | https://milesghoston-alt.github.io/primos-landscaping-916/ | READY - to send |
-| 16 | J&S Yard Care | Roseville | Saldanaj072@gmail.com | https://milesghoston-alt.github.io/j-and-s-yard-care-roseville/ | READY - to send |
-| 17 | Apex Tree Pros | Roseville | Apextreepros@gmail.com | https://milesghoston-alt.github.io/apex-tree-pros/ | READY - to send |
-| 18 | J&C All American Painting | Roseville | chuckmax76.cm86@gmail.com | https://milesghoston-alt.github.io/all-american-painting-roseville/ | READY - to send |
-| 19 | Luxury Auto Details | Roseville | 95747luxuryautodetails@gmail.com | https://milesghoston-alt.github.io/luxury-auto-details-roseville/ | READY - to send |
-| 20 | Fired Up Pizza Co | Roseville | FiredUpPizza916@gmail.com | https://milesghoston-alt.github.io/fired-up-pizza-co/ | READY - to send |
-| 21 | Aladdin Cafe Hookah & Kava Bar | Roseville | bigzobie22@gmail.com | https://milesghoston-alt.github.io/aladdin-cafe-roseville/ | READY - to send |
-| 22 | Diamond Blade Barber Studio | Roseville | Diamondbladebarberstudio@gmail.com | https://milesghoston-alt.github.io/diamond-blade-barber-studio/ | READY - to send |
-| 23 | Wilson Landscape | Citrus Heights | Wilsonlandscaping13@gmail.com | https://milesghoston-alt.github.io/wilson-landscape-citrus-heights/ | READY - to send |
-| 24 | Diamond Nails | Citrus Heights | Tuyphan30@gmail.com | https://milesghoston-alt.github.io/diamond-nails-citrus-heights/ | READY - to send |
-| 25 | Spring Nails Citrus Heights | Citrus Heights | Springnailscitrusheights@gmail.com | https://milesghoston-alt.github.io/spring-nails-citrus-heights/ | READY - to send |
-| 26 | Do It Right Painting | Citrus Heights | doitrightpainting1@gmail.com | https://milesghoston-alt.github.io/do-it-right-painting-citrus-heights/ | READY - to send |
-| 27 | Crumb and Butter Bakery | Citrus Heights | crumbandbutterbakery@gmail.com | https://milesghoston-alt.github.io/crumb-and-butter-bakery/ | READY - to send |
-| 28 | Charlie's Cafe | Citrus Heights | charlies.cafe@yahoo.com | https://milesghoston-alt.github.io/charlies-cafe-citrus-heights/ | READY - to send |
-| 29 | AllType Construction | Citrus Heights | alltypeconstructionsac@gmail.com | https://milesghoston-alt.github.io/alltype-construction-citrus-heights/ | READY - to send |
-| 30 | Steelheads Seamless Rain Gutters | Citrus Heights | steelheadsllc@gmail.com | https://milesghoston-alt.github.io/steelheads-seamless-rain-gutters/ | READY - to send |
-| 31 | Black Market Art Collective | Citrus Heights | Blackmarketartcollective1@gmail.com | https://milesghoston-alt.github.io/black-market-art-collective/ | READY - to send |
-| 32 | Platinum Pet Salon | Citrus Heights | platinumpetsalon@gmail.com | https://milesghoston-alt.github.io/platinum-pet-salon-citrus-heights/ | READY - to send |
-| 33 | G&M Cleaning LLC | Citrus Heights | gandmcleaning01@gmail.com | https://milesghoston-alt.github.io/g-and-m-cleaning-llc/ | READY - to send |
-| 34 | Elite Painting Services | Folsom | elitepaintingservices916@yahoo.com | https://milesghoston-alt.github.io/elite-painting-services-folsom/ | READY - to send |
-| 35 | Folsom Great Cuts | Folsom | folsomgreatcuts@gmail.com | https://milesghoston-alt.github.io/folsom-great-cuts/ | READY - to send |
-| 36 | A. Floyd Construction | Folsom | afloydconstruction@gmail.com | https://milesghoston-alt.github.io/a-floyd-construction/ | READY - to send |
-| 37 | Baker's Dozen Donuts Shop | Folsom | sopha0022@gmail.com | https://milesghoston-alt.github.io/bakers-dozen-donuts-folsom/ | READY - to send |
-| 38 | Fresh N Up Tile & Grout Co | Rancho Cordova | Freshnuptile@gmail.com | https://milesghoston-alt.github.io/fresh-n-up-tile-and-grout/ | READY - to send |
-| 39 | JC Landscape | Rancho Cordova | jcmail53@gmail.com | https://milesghoston-alt.github.io/jc-landscape-rancho-cordova/ | READY - to send |
-| 40 | Guzman's Carpet Cleaning | Rancho Cordova | marcoguzman279395@yahoo.com | https://milesghoston-alt.github.io/guzmans-carpet-cleaning/ | READY - to send |
-| 41 | Eduardo's Lawncare | Davis | eduardo.rd657@gmail.com | https://milesghoston-alt.github.io/eduardos-lawncare-davis/ | READY - to send |
-| 42 | Mg Handyman | Davis | Mg.ed.pro@gmail.com | https://milesghoston-alt.github.io/mg-handyman-davis/ | READY - to send |
-| 43 | Leticia Cleaning | Davis | L.gasca1984@gmail.com | https://milesghoston-alt.github.io/leticia-cleaning-davis/ | READY - to send |
-| 44 | Ana Martinez House Cleaning Services | Woodland | cleaningwithanamartinez@gmail.com | https://milesghoston-alt.github.io/ana-martinez-house-cleaning-woodland/ | READY - to send |
-| 45 | Hall Construction | Woodland | hallconstruction@yahoo.com | https://milesghoston-alt.github.io/hall-construction-woodland/ | READY - to send |
-| 46 | J&A Handyman Services | Woodland | Hernandezaj0055@outlook.com | https://milesghoston-alt.github.io/ja-handyman-services-woodland/ | READY - to send |
-| 47 | Francisco Sanchez | Woodland | Sanchezfs1971@gmail.com | https://milesghoston-alt.github.io/francisco-sanchez-lawn-woodland/ | READY - to send |
-| 48 | J Luna Construction Inc | Woodland | luna7043@sbcglobal.net | https://milesghoston-alt.github.io/j-luna-construction-woodland/ | READY - to send |
-| 49 | Dennis Martinez Handyman Home Services | Woodland | dennismartinez44.dm@gmail.com | https://milesghoston-alt.github.io/dennis-martinez-handyman-woodland/ | READY - to send |
-| 50 | A-one Handyman Service | Galt | a1handymanservice71@gmail.com | https://milesghoston-alt.github.io/a-one-handyman-service-galt/ | READY - to send |
-| 51 | Chavez Landscaping & Lawn Care | Galt | cesarchavez36@gmail.com | https://milesghoston-alt.github.io/chavez-landscaping-and-lawn-care-galt/ | READY - to send |
-| 52 | Galt Furniture | Galt | galtfurniture10@yahoo.com | https://milesghoston-alt.github.io/galt-furniture/ | READY - to send |
-| 53 | Salon 21 | Galt | shobhawl@yahoo.com | https://milesghoston-alt.github.io/salon-21-galt/ | READY - to send |
+| 1 | Rob's Handyman Service | Elk Grove | nildasmanonly@aol.com | https://milesghoston-alt.github.io/robs-handyman-service-elk-grove/ | SENT 2026-12-20 |
+| 2 | Landpark Landscape | Elk Grove | landparklandscape@comcast.net | https://milesghoston-alt.github.io/landpark-landscape-elk-grove/ | SENT 2026-12-20 |
+| 3 | Jose of all trades LLC | Elk Grove | joseofalltrades916@gmail.com | https://milesghoston-alt.github.io/jose-of-all-trades-elk-grove/ | SENT 2026-12-20 |
+| 4 | C & M Cleaning Services 916 | Elk Grove | 777cleaning@gmail.com | https://milesghoston-alt.github.io/c-and-m-cleaning-services-916/ | SENT 2026-12-20 |
+| 5 | Pro Cuts & Spa | Elk Grove | procutsspa@gmail.com | https://milesghoston-alt.github.io/pro-cuts-spa-elk-grove/ | SENT 2026-12-20 |
+| 6 | Friendly Nails | Elk Grove | friendlynails.eg@gmail.com | https://milesghoston-alt.github.io/friendly-nails-elk-grove/ | SENT 2026-12-20 |
+| 7 | The Fade Room Elk Grove | Elk Grove | Thefaderoom916@gmail.com | https://milesghoston-alt.github.io/the-fade-room-elk-grove/ | SENT 2026-12-20 |
+| 8 | The Filipino Table LLC | Elk Grove | thefilipinotable916@gmail.com | https://milesghoston-alt.github.io/the-filipino-table-elk-grove/ | SENT 2026-12-20 |
+| 9 | Fiji Roadside BBQ | Elk Grove | khiladizkrazykitchen916@gmail.com | https://milesghoston-alt.github.io/fiji-roadside-bbq-elk-grove/ | SENT 2026-12-20 |
+| 10 | PAL Painting Inc | Elk Grove | palpaintingco@gmail.com | https://milesghoston-alt.github.io/pal-painting-elk-grove/ | SENT 2026-12-20 |
+| 11 | Kaprico Painting | Elk Grove | kapricopainting@yahoo.com | https://milesghoston-alt.github.io/kaprico-painting-elk-grove/ | SENT 2026-12-20 |
+| 12 | Major League Landscaping | Elk Grove | MajorLeagueLandscape916@gmail.com | https://milesghoston-alt.github.io/major-league-landscaping-elk-grove/ | SENT 2026-12-20 |
+| 13 | Home Run Cleaning Service | Roseville | homeruncleaningrocks@gmail.com | https://milesghoston-alt.github.io/home-run-cleaning-roseville/ | SENT 2026-12-20 |
+| 14 | Marika's Home Services | Roseville | mariporter4@gmail.com | https://milesghoston-alt.github.io/marikas-home-services/ | SENT 2026-12-20 |
+| 15 | Primos Landscaping 916 | Roseville | primoslandscaping916@gmail.com | https://milesghoston-alt.github.io/primos-landscaping-916/ | SENT 2026-12-20 |
+| 16 | J&S Yard Care | Roseville | Saldanaj072@gmail.com | https://milesghoston-alt.github.io/j-and-s-yard-care-roseville/ | SENT 2026-12-20 |
+| 17 | Apex Tree Pros | Roseville | Apextreepros@gmail.com | https://milesghoston-alt.github.io/apex-tree-pros/ | SENT 2026-12-20 |
+| 18 | J&C All American Painting | Roseville | chuckmax76.cm86@gmail.com | https://milesghoston-alt.github.io/all-american-painting-roseville/ | SENT 2026-12-20 |
+| 19 | Luxury Auto Details | Roseville | 95747luxuryautodetails@gmail.com | https://milesghoston-alt.github.io/luxury-auto-details-roseville/ | SENT 2026-12-20 |
+| 20 | Fired Up Pizza Co | Roseville | FiredUpPizza916@gmail.com | https://milesghoston-alt.github.io/fired-up-pizza-co/ | SENT 2026-12-20 |
+| 21 | Aladdin Cafe Hookah & Kava Bar | Roseville | bigzobie22@gmail.com | https://milesghoston-alt.github.io/aladdin-cafe-roseville/ | SENT 2026-12-20 |
+| 22 | Diamond Blade Barber Studio | Roseville | Diamondbladebarberstudio@gmail.com | https://milesghoston-alt.github.io/diamond-blade-barber-studio/ | SENT 2026-12-20 |
+| 23 | Wilson Landscape | Citrus Heights | Wilsonlandscaping13@gmail.com | https://milesghoston-alt.github.io/wilson-landscape-citrus-heights/ | SENT 2026-12-20 |
+| 24 | Diamond Nails | Citrus Heights | Tuyphan30@gmail.com | https://milesghoston-alt.github.io/diamond-nails-citrus-heights/ | SENT 2026-12-20 |
+| 25 | Spring Nails Citrus Heights | Citrus Heights | Springnailscitrusheights@gmail.com | https://milesghoston-alt.github.io/spring-nails-citrus-heights/ | SENT 2026-12-20 |
+| 26 | Do It Right Painting | Citrus Heights | doitrightpainting1@gmail.com | https://milesghoston-alt.github.io/do-it-right-painting-citrus-heights/ | SENT 2026-12-20 |
+| 27 | Crumb and Butter Bakery | Citrus Heights | crumbandbutterbakery@gmail.com | https://milesghoston-alt.github.io/crumb-and-butter-bakery/ | SENT 2026-12-20 |
+| 28 | Charlie's Cafe | Citrus Heights | charlies.cafe@yahoo.com | https://milesghoston-alt.github.io/charlies-cafe-citrus-heights/ | SENT 2026-12-20 |
+| 29 | AllType Construction | Citrus Heights | alltypeconstructionsac@gmail.com | https://milesghoston-alt.github.io/alltype-construction-citrus-heights/ | SENT 2026-12-20 |
+| 30 | Steelheads Seamless Rain Gutters | Citrus Heights | steelheadsllc@gmail.com | https://milesghoston-alt.github.io/steelheads-seamless-rain-gutters/ | SENT 2026-12-20 |
+| 31 | Black Market Art Collective | Citrus Heights | Blackmarketartcollective1@gmail.com | https://milesghoston-alt.github.io/black-market-art-collective/ | SENT 2026-12-20 |
+| 32 | Platinum Pet Salon | Citrus Heights | platinumpetsalon@gmail.com | https://milesghoston-alt.github.io/platinum-pet-salon-citrus-heights/ | SENT 2026-12-20 |
+| 33 | G&M Cleaning LLC | Citrus Heights | gandmcleaning01@gmail.com | https://milesghoston-alt.github.io/g-and-m-cleaning-llc/ | SENT 2026-12-20 |
+| 34 | Elite Painting Services | Folsom | elitepaintingservices916@yahoo.com | https://milesghoston-alt.github.io/elite-painting-services-folsom/ | SENT 2026-12-20 |
+| 35 | Folsom Great Cuts | Folsom | folsomgreatcuts@gmail.com | https://milesghoston-alt.github.io/folsom-great-cuts/ | SENT 2026-12-20 |
+| 36 | A. Floyd Construction | Folsom | afloydconstruction@gmail.com | https://milesghoston-alt.github.io/a-floyd-construction/ | SENT 2026-12-20 |
+| 37 | Baker's Dozen Donuts Shop | Folsom | sopha0022@gmail.com | https://milesghoston-alt.github.io/bakers-dozen-donuts-folsom/ | SENT 2026-12-20 |
+| 38 | Fresh N Up Tile & Grout Co | Rancho Cordova | Freshnuptile@gmail.com | https://milesghoston-alt.github.io/fresh-n-up-tile-and-grout/ | SENT 2026-12-20 |
+| 39 | JC Landscape | Rancho Cordova | jcmail53@gmail.com | https://milesghoston-alt.github.io/jc-landscape-rancho-cordova/ | SENT 2026-12-20 |
+| 40 | Guzman's Carpet Cleaning | Rancho Cordova | marcoguzman279395@yahoo.com | https://milesghoston-alt.github.io/guzmans-carpet-cleaning/ | SENT 2026-12-20 |
+| 41 | Eduardo's Lawncare | Davis | eduardo.rd657@gmail.com | https://milesghoston-alt.github.io/eduardos-lawncare-davis/ | SENT 2026-12-20 |
+| 42 | Mg Handyman | Davis | Mg.ed.pro@gmail.com | https://milesghoston-alt.github.io/mg-handyman-davis/ | SENT 2026-12-20 |
+| 43 | Leticia Cleaning | Davis | L.gasca1984@gmail.com | https://milesghoston-alt.github.io/leticia-cleaning-davis/ | SENT 2026-12-20 |
+| 44 | Ana Martinez House Cleaning Services | Woodland | cleaningwithanamartinez@gmail.com | https://milesghoston-alt.github.io/ana-martinez-house-cleaning-woodland/ | SENT 2026-12-20 |
+| 45 | Hall Construction | Woodland | hallconstruction@yahoo.com | https://milesghoston-alt.github.io/hall-construction-woodland/ | SENT 2026-12-20 |
+| 46 | J&A Handyman Services | Woodland | Hernandezaj0055@outlook.com | https://milesghoston-alt.github.io/ja-handyman-services-woodland/ | SENT 2026-12-20 |
+| 47 | Francisco Sanchez | Woodland | Sanchezfs1971@gmail.com | https://milesghoston-alt.github.io/francisco-sanchez-lawn-woodland/ | SENT 2026-12-20 |
+| 48 | J Luna Construction Inc | Woodland | luna7043@sbcglobal.net | https://milesghoston-alt.github.io/j-luna-construction-woodland/ | SENT 2026-12-20 |
+| 49 | Dennis Martinez Handyman Home Services | Woodland | dennismartinez44.dm@gmail.com | https://milesghoston-alt.github.io/dennis-martinez-handyman-woodland/ | SENT 2026-12-20 |
+| 50 | A-one Handyman Service | Galt | a1handymanservice71@gmail.com | https://milesghoston-alt.github.io/a-one-handyman-service-galt/ | SENT 2026-12-20 |
+| 51 | Chavez Landscaping & Lawn Care | Galt | cesarchavez36@gmail.com | https://milesghoston-alt.github.io/chavez-landscaping-and-lawn-care-galt/ | SENT 2026-12-20 |
+| 52 | Galt Furniture | Galt | galtfurniture10@yahoo.com | https://milesghoston-alt.github.io/galt-furniture/ | SENT 2026-12-20 |
+| 53 | Salon 21 | Galt | shobhawl@yahoo.com | https://milesghoston-alt.github.io/salon-21-galt/ | SENT 2026-12-20 |
 
 ---
 
@@ -74,7 +75,7 @@ Status: sent 2026-12-20 from milesghoston@gmail.com by Buffy. Round 4 of 2026-12
 **Email source (public):** https://nextdoor.com/pages/robs-handyman-service-elk-grove-ca  
 **Listing checked:** https://nextdoor.com/pages/robs-handyman-service-elk-grove-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Rob's Handyman Service
@@ -109,7 +110,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/landpark-landscape-elk-grove-ca  
 **Listing checked:** https://www.yelp.com/biz/landpark-landscape-elk-grove
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Landpark Landscape
@@ -144,7 +145,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/jose-of-all-trades-llc-elk-grove-ca  
 **Listing checked:** https://nextdoor.com/pages/jose-of-all-trades-llc-elk-grove-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Jose of all trades LLC
@@ -179,7 +180,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/C-M-Cleaning-Services-916-100057482378195  
 **Listing checked:** https://www.facebook.com/p/C-M-Cleaning-Services-916-100057482378195
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for C & M Cleaning Services 916
@@ -214,7 +215,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Pro-Cuts-Spa-100067682445327  
 **Listing checked:** https://www.facebook.com/p/Pro-Cuts-Spa-100067682445327
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Pro Cuts & Spa
@@ -249,7 +250,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Friendly-Nails-100063690484537  
 **Listing checked:** https://www.facebook.com/p/Friendly-Nails-100063690484537
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Friendly Nails
@@ -284,7 +285,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/thefaderoom916  
 **Listing checked:** https://www.facebook.com/thefaderoom916
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for The Fade Room Elk Grove
@@ -319,7 +320,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/The-Filipino-Table-LLC-61594254491033  
 **Listing checked:** https://www.facebook.com/p/The-Filipino-Table-LLC-61594254491033
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for The Filipino Table LLC
@@ -354,7 +355,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Fiji-road-side-BBQ-61566144361983  
 **Listing checked:** https://www.facebook.com/p/Fiji-road-side-BBQ-61566144361983
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Fiji Roadside BBQ
@@ -389,7 +390,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/PAL-Painting-Inc-61558131154952  
 **Listing checked:** https://www.facebook.com/p/PAL-Painting-Inc-61558131154952
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for PAL Painting Inc
@@ -424,7 +425,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/KapricoPainting  
 **Listing checked:** https://www.facebook.com/KapricoPainting
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Kaprico Painting
@@ -459,7 +460,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/casey-cleland-elk-grove-ca-2  
 **Listing checked:** https://www.yelp.com/biz/major-league-landscaping-elk-grove
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Major League Landscaping
@@ -494,7 +495,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/homerun101  
 **Listing checked:** https://www.facebook.com/homerun101
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Home Run Cleaning Service
@@ -529,7 +530,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/marikashomeservices  
 **Listing checked:** https://www.facebook.com/marikashomeservices
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Marika's Home Services
@@ -564,7 +565,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Primos-Landscaping-916-61573850686995  
 **Listing checked:** https://www.facebook.com/p/Primos-Landscaping-916-61573850686995
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Primos Landscaping 916
@@ -599,7 +600,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/js-yard-care-roseville-ca  
 **Listing checked:** https://nextdoor.com/pages/js-yard-care-roseville-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for J&S Yard Care
@@ -634,7 +635,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Apex-Tree-Pros-61550198946316  
 **Listing checked:** https://www.facebook.com/p/Apex-Tree-Pros-61550198946316
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Apex Tree Pros
@@ -669,7 +670,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/chuckmax76.cm86  
 **Listing checked:** https://www.facebook.com/chuckmax76.cm86
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for J&C All American Painting
@@ -704,7 +705,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/luxuryautodetails  
 **Listing checked:** https://www.facebook.com/luxuryautodetails
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Luxury Auto Details
@@ -739,7 +740,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Fired-Up-Pizza-Co-61575059378527  
 **Listing checked:** https://www.facebook.com/p/Fired-Up-Pizza-Co-61575059378527
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Fired Up Pizza Co
@@ -774,7 +775,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/aladdinroseville  
 **Listing checked:** https://www.yelp.com/biz/aladdin-cafe-hookah-and-kava-bar-roseville
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Aladdin Cafe Hookah & Kava Bar
@@ -809,7 +810,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/Diamondbladebarbering  
 **Listing checked:** https://www.facebook.com/Diamondbladebarbering
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Diamond Blade Barber Studio
@@ -844,7 +845,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/people/Wilson-landscape/61572421051617  
 **Listing checked:** https://www.yelp.com/biz/wilson-landscape-citrus-heights-4
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Wilson Landscape
@@ -879,7 +880,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/diamondnailsinCA  
 **Listing checked:** https://www.facebook.com/diamondnailsinCA
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Diamond Nails
@@ -914,7 +915,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Spring-nails-citrus-heights-100070733864589  
 **Listing checked:** https://www.yelp.com/biz/spring-nails-citrus-heights-citrus-heights
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Spring Nails Citrus Heights
@@ -949,7 +950,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/doitrightpainting  
 **Listing checked:** https://www.yelp.com/biz/do-it-right-painting-and-decorating-roseville-2
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Do It Right Painting
@@ -984,7 +985,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/cheesecakeandchicken/about  
 **Listing checked:** https://www.facebook.com/cheesecakeandchicken
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Crumb and Butter Bakery
@@ -1019,7 +1020,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/Charlies-Cafe-549768471886261  
 **Listing checked:** https://www.facebook.com/Charlies-Cafe-549768471886261
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Charlie's Cafe
@@ -1054,7 +1055,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/AllType-Construction-61560300758657  
 **Listing checked:** https://www.yelp.com/biz/alltype-construction-citrus-heights
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for AllType Construction
@@ -1089,7 +1090,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/SteelheadsLLC  
 **Listing checked:** https://www.facebook.com/SteelheadsLLC
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Steelheads Seamless Rain Gutters
@@ -1124,7 +1125,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/blackmarketartcollective1  
 **Listing checked:** https://www.facebook.com/blackmarketartcollective1
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Black Market Art Collective
@@ -1159,7 +1160,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Platinum-Pet-Salon-61575829383588  
 **Listing checked:** https://www.yelp.com/biz/platinum-pet-salon-citrus-heights
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Platinum Pet Salon
@@ -1194,7 +1195,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/cleaning-crew-housekeepers-lincoln-ca  
 **Listing checked:** https://nextdoor.com/pages/cleaning-crew-housekeepers-lincoln-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for G&M Cleaning LLC
@@ -1229,7 +1230,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/ElitePainting916  
 **Listing checked:** https://www.yelp.com/biz/elite-painting-services-folsom
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Elite Painting Services
@@ -1264,7 +1265,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/folsomgreatcuts  
 **Listing checked:** https://www.yelp.com/biz/folsom-great-cuts-folsom
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Folsom Great Cuts
@@ -1299,7 +1300,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/a-floyd-construction-folsom-ca  
 **Listing checked:** https://nextdoor.com/pages/a-floyd-construction-folsom-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for A. Floyd Construction
@@ -1334,7 +1335,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Bakers-Dozen-Donuts-Shop-100063465915421  
 **Listing checked:** https://www.yelp.com/biz/bakers-dozen-donuts-folsom
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Baker's Dozen Donuts Shop
@@ -1369,7 +1370,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/61578281453181  
 **Listing checked:** https://www.facebook.com/61578281453181
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Fresh N Up Tile & Grout Co
@@ -1404,7 +1405,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/jc-landscape-rancho-cordova-ca  
 **Listing checked:** https://nextdoor.com/pages/jc-landscape-rancho-cordova-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for JC Landscape
@@ -1439,7 +1440,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://www.facebook.com/p/Guzmans-Carpet-Cleaning-100063954071681  
 **Listing checked:** https://www.facebook.com/p/Guzmans-Carpet-Cleaning-100063954071681
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Guzman's Carpet Cleaning
@@ -1474,7 +1475,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/eduardo-ruiz-davis-ca  
 **Listing checked:** https://nextdoor.com/pages/eduardo-ruiz-davis-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Eduardo's Lawncare
@@ -1509,7 +1510,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/mg-handyman-davis-ca  
 **Listing checked:** https://nextdoor.com/pages/mg-handyman-davis-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Mg Handyman
@@ -1544,7 +1545,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/gascas-cleaning-davis-ca  
 **Listing checked:** https://nextdoor.com/pages/gascas-cleaning-davis-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Leticia Cleaning
@@ -1579,7 +1580,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/ana-martinez-house-cleaning-services-woodland-ca  
 **Listing checked:** https://nextdoor.com/pages/ana-martinez-house-cleaning-services-woodland-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Ana Martinez House Cleaning Services
@@ -1614,7 +1615,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/hallconstructionyahoocom-woodland-ca  
 **Listing checked:** https://nextdoor.com/pages/hallconstructionyahoocom-woodland-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Hall Construction
@@ -1649,7 +1650,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/ja-handyman-services-woodland-ca  
 **Listing checked:** https://nextdoor.com/pages/ja-handyman-services-woodland-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for J&A Handyman Services
@@ -1684,7 +1685,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/francisco-sanchez-woodland-ca  
 **Listing checked:** https://nextdoor.com/pages/francisco-sanchez-woodland-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Francisco Sanchez
@@ -1719,7 +1720,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/jorge-luna-woodland-ca  
 **Listing checked:** https://nextdoor.com/pages/jorge-luna-woodland-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for J Luna Construction Inc
@@ -1754,7 +1755,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/dennis-martinez-tree-handyman-home-services-woodland-ca  
 **Listing checked:** https://nextdoor.com/pages/dennis-martinez-tree-handyman-home-services-woodland-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Dennis Martinez Handyman Home Services
@@ -1789,7 +1790,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/a-one-handyman-service-galt-california  
 **Listing checked:** https://nextdoor.com/pages/a-one-handyman-service-galt-california
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for A-one Handyman Service
@@ -1824,7 +1825,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/chavez-landscaping-lawn-care-lodi-ca  
 **Listing checked:** https://nextdoor.com/pages/chavez-landscaping-lawn-care-lodi-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Chavez Landscaping & Lawn Care
@@ -1859,7 +1860,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/galt-furniture-galt-ca  
 **Listing checked:** https://nextdoor.com/pages/galt-furniture-galt-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Galt Furniture
@@ -1894,7 +1895,7 @@ Moon Buff, 3476 Loggerhead Way, Sacramento, CA 95834. Reply STOP to opt out.
 **Email source (public):** https://nextdoor.com/pages/salon-21-galt-ca  
 **Listing checked:** https://nextdoor.com/pages/salon-21-galt-ca
 
-### First email (READY - send today)
+### First email
 
 ```text
 Subject: I made a free website for Salon 21
