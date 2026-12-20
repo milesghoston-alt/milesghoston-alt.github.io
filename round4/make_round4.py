@@ -2,12 +2,12 @@
 """Round 4: builds leads4.csv, tracker.csv, outreach4.md and the demos.
 
 Reads selected.json (verified round-4 leads), or data_*.b64 when selected.json is absent, and uses build_demos.py for
-the page layout. Writes:
+the page layout. sent.json marks which leads were emailed (status SENT + time). Writes:
     round4/leads4.csv        (the 8 asked columns + demo facts)
-    round4/tracker.csv       (send tracker; kept as-is if it already exists so SENT rows stay)
-    round4/outreach4.md      (one ready-to-send first email per business)
+    round4/tracker.csv       (send tracker built from leads + sent.json)
+    round4/outreach4.md      (one first email per business)
     round4/demos4/<slug>/    (index.html + styles.css)
-Usage: python3 make_round4.py [--out DIR] [--fresh-tracker]
+Usage: python3 make_round4.py [--out DIR]
 """
 import argparse
 import csv
@@ -82,7 +82,6 @@ def clean_page(page):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(HERE / "demos4"))
-    ap.add_argument("--fresh-tracker", action="store_true")
     args = ap.parse_args()
     out = pathlib.Path(args.out)
 
@@ -119,29 +118,42 @@ def main():
         w.writeheader()
         w.writerows(rows)
 
-    tracker_path = HERE / "tracker.csv"
-    if args.fresh_tracker or not tracker_path.exists():
-        with open(tracker_path, "w", newline="", encoding="utf-8") as f:
-            w = csv.writer(f)
-            w.writerow(["#", "slug", "name", "area", "email", "demo_link", "email_source_url", "status", "date_sent", "follow_up_due", "reply", "notes"])
-            for r in rows:
+    sent_path = HERE / "sent.json"
+    sent = {}
+    follow_up = ""
+    if sent_path.exists():
+        sdata = json.load(open(sent_path, encoding="utf-8"))
+        follow_up = sdata.get("follow_up_due", "")
+        for e in sdata.get("sent", []):
+            sent[e["slug"]] = e
+    with open(HERE / "tracker.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["#", "slug", "name", "area", "email", "demo_link", "email_source_url", "status", "date_sent", "follow_up_due", "reply", "notes"])
+        for r in rows:
+            e = sent.get(r["slug"])
+            if e:
+                w.writerow([r["priority"], r["slug"], r["name"], r["area"], r["email"], r["demo_link"],
+                            r["email_source_url"], "SENT", e.get("sent_utc", ""), follow_up, "", e.get("notes", "")])
+            else:
                 w.writerow([r["priority"], r["slug"], r["name"], r["area"], r["email"], r["demo_link"],
                             r["email_source_url"], "READY - to send", "", "", "", ""])
 
     out_md = []
-    out_md.append("# The Standout - Round 4 Ready-to-Send Emails (53 Email-Only Leads)")
+    out_md.append("# The Standout - Round 4 Emails (53 Email-Only Leads)")
     out_md.append("")
-    out_md.append("Status: sent 2026-12-20 from milesghoston@gmail.com by Buffy. Round 4 of 2026-12-20.")
+    out_md.append("Status: SENT 2026-12-20 (11:13-11:16 PT) from milesghoston@gmail.com by Buffy. Round 4 of 2026-12-20.")
     out_md.append("")
     out_md.append("- 53 new Sacramento-area small businesses in Elk Grove, Roseville, Citrus Heights, Folsom, Rancho Cordova, Davis, Woodland and Galt. Each has no website and a public email (source URL below every email).")
     out_md.append("- Each email includes the $397 Stripe link and the $25/month care plan.")
+    out_md.append("- Rows 33-53: the secondary offers-page link in the sent email has a typo. The $397 Stripe link is correct in all 53.")
     out_md.append("- Each business is contacted at most once a week. Reply STOP means opt out: do not email again.")
     out_md.append("- Track replies in tracker.csv. Follow-up is due 2 days later if no reply.")
     out_md.append("")
     out_md.append("| # | Business | Area | Public email | Demo link | Status |")
     out_md.append("|---|----------|------|--------------|-----------|--------|")
     for r in rows:
-        out_md.append(f"| {r['priority']} | {r['name']} | {r['area']} | {r['email']} | {r['demo_link']} | READY - to send |")
+        st = "SENT 2026-12-20" if r["slug"] in sent else "READY - to send"
+        out_md.append(f"| {r['priority']} | {r['name']} | {r['area']} | {r['email']} | {r['demo_link']} | {st} |")
     out_md.append("")
     out_md.append("---")
     out_md.append("")
@@ -156,7 +168,7 @@ def main():
         out_md.append(f"**Email source (public):** {r['email_source_url']}  ")
         out_md.append(f"**Listing checked:** {r['listing_url']}")
         out_md.append("")
-        out_md.append("### First email (READY - send today)")
+        out_md.append("### First email")
         out_md.append("")
         out_md.append("```text")
         out_md.append(FIRST.format(name=r["name"], greet=greet, link=r["demo_link"], pay=PAY, paypage=PAY_PAGE, sign=SIGN))
