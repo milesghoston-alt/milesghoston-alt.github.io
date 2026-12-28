@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riverbend Tackle Co. - One Page Website Sample</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:#12231d;background:#fff;line-height:1.5}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+  header{background:#0f3d2e;color:#fff}
+  .top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:.3px}
+  .dot{width:12px;height:12px;border-radius:50%;background:#f2b544}
+  nav a{color:#d8e8e1;text-decoration:none;margin-left:22px;font-size:15px}
+  .call{background:#f2b544;color:#12231d;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:15px}
+  .hero{padding:54px 0 60px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+  .hero h1{font-size:44px;line-height:1.12;letter-spacing:-.5px;margin-bottom:16px}
+  .hero p{color:#cfe2da;font-size:18px;max-width:44ch;margin-bottom:26px}
+  .hero .row{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 22px;border-radius:9px;text-decoration:none;font-weight:700;font-size:16px}
+  .btn-main{background:#f2b544;color:#12231d}
+  .btn-ghost{border:1.5px solid #6f9c8c;color:#eaf4f0}
+  .card{background:#164a38;border:1px solid #2a6a53;border-radius:14px;padding:22px}
+  .card h3{font-size:15px;text-transform:uppercase;letter-spacing:1px;color:#9dc4b5;margin-bottom:14px}
+  .line{display:flex;justify-content:space-between;font-size:16px;padding:7px 0;border-bottom:1px dashed #2a6a53}
+  .line:last-child{border:0}
+  .line b{color:#f2b544}
+  section{padding:56px 0}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px}
+  .box{border:1px solid #e2e8e5;border-radius:12px;padding:22px}
+  .box h4{font-size:18px;margin-bottom:8px}
+  .box p{color:#4d625a;font-size:15px}
+  .h2{font-size:30px;letter-spacing:-.3px}
+  .sub{color:#4d625a;margin-top:8px}
+  .band{background:#f6f8f7;border-top:1px solid #e2e8e5;border-bottom:1px solid #e2e8e5}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+  .hours li{list-style:none;display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e2e8e5;font-size:16px}
+  footer{background:#0f3d2e;color:#bcd6cb;padding:26px 0;font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand"><span class="dot"></span>Riverbend Tackle Co.</div>
+    <nav>
+      <a href="#shop">Shop</a>
+      <a href="#repairs">Repairs</a>
+      <a href="#hours">Hours</a>
+      <a class="call" href="tel:9165550123">Call 916-555-0123</a>
+    </nav>
+  </div>
+  <div class="wrap hero">
+    <div>
+      <h1>Rod, reel and tackle shop on the Sacramento River.</h1>
+      <p>Family run since 1998. Custom rod wraps, reel service, live bait and the local water report every morning.</p>
+      <div class="row">
+        <a class="btn btn-main" href="tel:9165550123">Call the shop</a>
+        <a class="btn btn-ghost" href="#hours">See hours</a>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Today's water report</h3>
+      <div class="line"><span>River flow</span><b>Steady</b></div>
+      <div class="line"><span>Water temp</span><b>52&deg;F</b></div>
+      <div class="line"><span>Biting</span><b>Striped bass</b></div>
+      <div class="line"><span>Live bait</span><b>In stock</b></div>
+    </div>
+  </div>
+</header>
+
+<section id="shop">
+  <div class="wrap">
+    <h2 class="h2">What we do</h2>
+    <p class="sub">Straightforward help from people who fish this water.</p>
+    <div class="grid">
+      <div class="box"><h4>Custom rod building</h4><p>Guides wrapped and finished in shop. Bring your blank or pick one off the rack.</p></div>
+      <div class="box"><h4>Reel service</h4><p>Clean, lube and drag rebuild. Most reels back in three days.</p></div>
+      <div class="box"><h4>Tackle and bait</h4><p>Live bait, weights, line spooling and the lures that work here right now.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="hours">
+  <div class="wrap two">
+    <div>
+      <h2 class="h2">Find us</h2>
+      <p class="sub">2500 Riverbend Way, Sacramento, CA. Parking in the back.</p>
+    </div>
+    <div>
+      <ul class="hours">
+        <li><span>Mon to Fri</span><b>6am - 6pm</b></li>
+        <li><span>Saturday</span><b>5am - 5pm</b></li>
+        <li><span>Sunday</span><b>6am - 2pm</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Riverbend Tackle Co. &middot; Sacramento, CA</span>
+    <span>Sample page built by Moon Buff</span>
+  </div>
+</footer>
+</body>
+</html>
